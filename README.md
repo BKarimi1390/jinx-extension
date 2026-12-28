@@ -17,11 +17,17 @@
 
 See today’s date in the Persian calendar, pick a task and start a 25-minute timer. Jinx puts the tools you choose on the page you see when you open a tab. The interface is in Persian and reads right to left.
 
-[Install](#install) · [Set up the dashboard](#set-up-the-dashboard) · [Connect an AI model](#connect-an-ai-model) · [Get the wallpaper](screenshots/moonrise.webp)
+[Edge 2.0.25 release notes (فارسی)](RELEASE_NOTES.md) · [Install](#install) · [Set up the dashboard](#set-up-the-dashboard) · [Connect an AI model](#connect-an-ai-model) · [Get the wallpaper](screenshots/moonrise.webp)
 
 ![Persian dashboard with the clock, search and weather above a calendar, Pomodoro timer, tasks and exchange rates](screenshots/newtab.webp)
 
-*The Moonrise layout uses a transparent theme. The weather and market values in this screenshot are examples.*
+*Jinx 2.0.25 for Edge with the glass theme and Moonrise wallpaper. The screenshots use a demo profile and sample weather and market data.*
+
+## What’s new in Jinx 2.0.25 for Edge
+
+Your current wallpaper stays on screen until the full image is ready. Your profile photo survives a reload, and saving your own username no longer triggers a duplicate-name error.
+
+[Release notes and 4K test (فارسی)](RELEASE_NOTES.md) · [Profile](screenshots/profile.webp) · [AI assistant](screenshots/assistant.webp)
 
 ## Install
 
@@ -41,15 +47,17 @@ Back up your existing folder, replace its contents in place and click **Reload**
 - **Plan your day.** Keep the Persian calendar and weather in view. Add the currency widget if you follow the dollar, euro or gold. Online widgets need a connection to their data services.
 - **Use this background.** Save [Moonrise at its original size](screenshots/moonrise.webp). In «تنظیمات» open «تصویر زمینه‌ها» and choose the file under «تصویر سفارشی». Open «ظاهری» to change the theme, typeface and tab title.
 
-![Appearance settings in the light theme, including the font and new-tab title](screenshots/appearance.webp)
+![Persian font previews in the light theme on Jinx 2.0.25 for Edge](screenshots/appearance.webp)
 
 ## Connect an AI model
 
-Open **تنظیمات ← هوش مصنوعی**. Enter your API key from [Jinx](https://jinx.metora.ir), choose a model available to your account and click «ذخیره تنظیمات». Use «تست اتصال» to check the connection before opening the AI widget. Model availability and credit depend on your account.
+**In Jinx 2.0.25 for Edge**, select the sparkles near the middle of the bottom bar. Enter your personal Jinx API key and choose «بررسی کلید و دریافت مدل‌ها» to load the models available to your account.
 
-![AI settings with a blank key field, model choices and a connection test](screenshots/assistant.webp)
+![Jinx AI connection screen with an empty API key field and a button to check the key and load models](screenshots/assistant.webp)
 
-**Choose a model**
+**In the 9.0.0 repository build**, open **تنظیمات ← هوش مصنوعی**. Enter your API key from [Jinx](https://jinx.metora.ir), choose a model available to your account and click «ذخیره تنظیمات». Use «تست اتصال» to check the connection before opening the AI widget. Model availability and credit depend on your account.
+
+**Choose a model in 9.0.0**
 
 The [AI settings](chunks/setting-DH2tuQZK.js) offer three presets. The default is `jinx-1-air`. You can also select `jinx-0.5-god` or `jinx-3-legion`. If a model fails to respond, check that your account has access to that model.
 
