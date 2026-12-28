@@ -4,6 +4,15 @@
 
 ![Jinx over an illustrated mountain observatory at night](screenshots/hero.webp)
 
+<p align="center" dir="ltr">
+  <a href="chunks/newtab-BjpSpWe1.js"><code>JavaScript</code></a> ·
+  <a href="chunks/ui-tOqh0H6X.js"><code>React</code></a> ·
+  <a href="assets/newtab-Byr0eZm0.css"><code>Tailwind CSS</code></a> ·
+  <a href="newtab.html"><code>HTML</code></a> ·
+  <a href="manifest.json"><code>Manifest V3</code></a> ·
+  <a href="#connect-an-ai-model"><code>Jinx AI</code></a>
+</p>
+
 # Jinx for your new tab
 
 See today’s date in the Persian calendar, pick a task and start a 25-minute timer. Jinx puts the tools you choose on the page you see when you open a tab. The interface is in Persian and reads right to left.
@@ -40,6 +49,21 @@ Open **تنظیمات ← هوش مصنوعی**. Enter your API key from [Jinx](
 
 ![AI settings with a blank key field, model choices and a connection test](screenshots/assistant.webp)
 
+**Choose a model**
+
+The [AI settings](chunks/setting-DH2tuQZK.js) offer three presets. The default is `jinx-1-air`. You can also select `jinx-0.5-god` or `jinx-3-legion`. If a model fails to respond, check that your account has access to that model.
+
+**Try the assistant**
+
+- “Group my open tabs by topic and show me the list. Keep every tab open.”
+- “Find the astronomy article I have open and summarize its three main points.”
+
+Choose a model that supports browser tools for these requests. Depending on the task, the assistant may send tab titles, URLs or page text to the model service. Try it on public pages first.
+
+## Inside the extension
+
+The [HTML entry page](newtab.html) loads JavaScript and CSS when you open a tab. The [dashboard](chunks/newtab-BjpSpWe1.js) renders widgets with React, sends chat requests to the AI API and displays replies as they stream in. [Tailwind CSS](assets/newtab-Byr0eZm0.css) controls layout and styling. The [background service worker](background.js) handles extension messages and caching.
+
 ## Permissions and privacy
 
 Review [manifest.json](manifest.json) before installing. Jinx requests storage, search, tabs, scripting, active-tab access and access to HTTP and HTTPS sites. Bookmarks, tab groups and identity are optional permissions. Check which service is selected before entering a key. Keep keys, private messages and personal details out of screenshots and issue reports.
@@ -48,6 +72,6 @@ For a bug report, include your browser version, the Jinx version, the steps you 
 
 ---
 
-Based on [Widgetify](https://widgetify.ir/) · [Metora](https://metora.ir) · [Repository license](LICENSE)
+Based on [Widgetify](https://widgetify.ir/) · [Repository license](LICENSE)
 
 made with ❤️ by [BKarimi1390](https://github.com/BKarimi1390) and [sirbnl](https://github.com/SirBNL)

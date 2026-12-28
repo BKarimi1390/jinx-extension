@@ -1,0 +1,4 @@
+/background.js -linguist-generated
+/chunks/*.js -linguist-generated
+/chunks/confetti.module-*.js linguist-vendored
+/assets/newtab-*.css -linguist-generated -linguist-vendored
