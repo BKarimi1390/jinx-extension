@@ -17,13 +17,13 @@
 
 See today’s date in the Persian calendar, pick a task and start a 25-minute timer. Jinx puts the tools you choose on the page you see when you open a tab. The interface is in Persian and reads right to left.
 
-[Edge 2.0.25 release notes (فارسی)](RELEASE_NOTES.md) · [Install](#install) · [Set up the dashboard](#set-up-the-dashboard) · [Connect an AI model](#connect-an-ai-model) · [Get the wallpaper](screenshots/moonrise.webp)
+[Jinx 2.0.25 release notes (فارسی)](RELEASE_NOTES.md) · [Install](#install) · [Set up the dashboard](#set-up-the-dashboard) · [Connect an AI model](#connect-an-ai-model) · [Get the wallpaper](screenshots/moonrise.webp)
 
 ![Persian dashboard with the clock, search and weather above a calendar, Pomodoro timer, tasks and exchange rates](screenshots/newtab.webp)
 
-*Jinx 2.0.25 for Edge with the glass theme and Moonrise wallpaper. The screenshots use a demo profile and sample weather and market data.*
+*Jinx 2.0.25 with the glass theme and Moonrise wallpaper. The screenshots use a demo profile and sample weather and market data.*
 
-## What’s new in Jinx 2.0.25 for Edge
+## What’s new in Jinx 2.0.25
 
 Your current wallpaper stays on screen until the full image is ready. Your profile photo survives a reload, and saving your own username no longer triggers a duplicate-name error.
 
@@ -31,10 +31,10 @@ Your current wallpaper stays on screen until the full image is ready. Your profi
 
 ## Install
 
-This repository contains the [9.0.0 build](manifest.json). You can load the compiled extension directly.
+This repository contains the [9.0.0 build](manifest.json). These steps are for desktop browsers that support unpacked Manifest V3 extensions.
 
 1. Choose **Code → Download ZIP** on GitHub. Extract the archive to a folder you plan to keep.
-2. Open `edge://extensions` in Microsoft Edge or `chrome://extensions` in Chrome.
+2. Open the **Extensions** menu in your browser and choose **Manage extensions**.
 3. Enable **Developer mode** and choose **Load unpacked**. Select the extracted folder containing `manifest.json`.
 4. Open a new tab. If another extension has taken over the page, disable its new-tab override and try again.
 
@@ -47,11 +47,11 @@ Back up your existing folder, replace its contents in place and click **Reload**
 - **Plan your day.** Keep the Persian calendar and weather in view. Add the currency widget if you follow the dollar, euro or gold. Online widgets need a connection to their data services.
 - **Use this background.** Save [Moonrise at its original size](screenshots/moonrise.webp). In «تنظیمات» open «تصویر زمینه‌ها» and choose the file under «تصویر سفارشی». Open «ظاهری» to change the theme, typeface and tab title.
 
-![Persian font previews in the light theme on Jinx 2.0.25 for Edge](screenshots/appearance.webp)
+![Persian font previews in the light theme on Jinx 2.0.25](screenshots/appearance.webp)
 
 ## Connect an AI model
 
-**In Jinx 2.0.25 for Edge**, select the sparkles near the middle of the bottom bar. Enter your personal Jinx API key and choose «بررسی کلید و دریافت مدل‌ها» to load the models available to your account.
+**In Jinx 2.0.25**, select the sparkles near the middle of the bottom bar. Enter your personal Jinx API key and choose «بررسی کلید و دریافت مدل‌ها» to load the models available to your account.
 
 ![Jinx AI connection screen with an empty API key field and a button to check the key and load models](screenshots/assistant.webp)
 
